@@ -1,12 +1,12 @@
 cask "dleapp" do
-  version "v2026.5.0"
+  version "v2026.5.1"
 
   if Hardware::CPU.intel?
-    url "https://github.com/abrignoni/DLEAPP/releases/download/v2026.5.0/DLEAPP-2026.5.0-macos-x64.dmg"
-    sha256 "1cf0dbaf4623d0a03b0053e1a49d057e94f4e4083a6d4595f56c523300b0dbd1"
+    url "https://github.com/abrignoni/DLEAPP/releases/download/v2026.5.1/DLEAPP-2026.5.1-macos-x64.dmg"
+    sha256 "e18d5c43954ac63db5b4e308dd65db76195e441ab04258f9c1bd66d3ede175a3"
   else
-    url "https://github.com/abrignoni/DLEAPP/releases/download/v2026.5.0/DLEAPP-2026.5.0-macos-arm64.dmg"
-    sha256 "777e59c080762a4c25784a791ac886b1150116e7859dea89da4687c52edbb965"
+    url "https://github.com/abrignoni/DLEAPP/releases/download/v2026.5.1/DLEAPP-2026.5.1-macos-arm64.dmg"
+    sha256 "8da02e22529f9a2e108470eab1569beb806a42996078eb21541fb769a919cf90"
   end
 
   name "DLEAPP"

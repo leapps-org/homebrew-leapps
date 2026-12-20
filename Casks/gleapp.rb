@@ -1,12 +1,12 @@
 cask "gleapp" do
-  version "v2026.5.9"
+  version "v2026.5.10"
 
   if Hardware::CPU.intel?
-    url "https://github.com/abrignoni/GLEAPP/releases/download/v2026.5.9/GLEAPP-2026.5.9-macos-x64.dmg"
-    sha256 "999af234224f3d9b1d556b33236fb106bab3ee6ece8362164edc4e13f90c2ada"
+    url "https://github.com/abrignoni/GLEAPP/releases/download/v2026.5.10/GLEAPP-2026.5.10-macos-x64.dmg"
+    sha256 "6aba58e784f2845729a97d405428f847c691cf3704d6c4bd87a9ed699aded090"
   else
-    url "https://github.com/abrignoni/GLEAPP/releases/download/v2026.5.9/GLEAPP-2026.5.9-macos-arm64.dmg"
-    sha256 "4d2225ee0d1e057758a9856c132d508b241b595b0f5b88f9675c692c0c026286"
+    url "https://github.com/abrignoni/GLEAPP/releases/download/v2026.5.10/GLEAPP-2026.5.10-macos-arm64.dmg"
+    sha256 "82afef6675567e0472eb72cf934b2ed01a3a963a087bb8ddb8bf372ca1e68e15"
   end
 
   name "GLEAPP"
