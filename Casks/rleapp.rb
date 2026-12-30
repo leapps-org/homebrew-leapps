@@ -1,12 +1,12 @@
 cask "rleapp" do
-  version "v2026.5.1"
+  version "v2026.5.2"
 
   if Hardware::CPU.intel?
-    url "https://github.com/abrignoni/RLEAPP/releases/download/v2026.5.1/RLEAPP-2026.5.1-macos-x64.dmg"
-    sha256 "bd2dcdb3e2bae9d4398b5d098ae1ab0099b20eb0097a382c8c1c419167c6e298"
+    url "https://github.com/abrignoni/RLEAPP/releases/download/v2026.5.2/RLEAPP-2026.5.2-macos-x64.dmg"
+    sha256 "64793439904130fc195ae3b7a4f2d6526c708886d670d09c283b49861de466c0"
   else
-    url "https://github.com/abrignoni/RLEAPP/releases/download/v2026.5.1/RLEAPP-2026.5.1-macos-arm64.dmg"
-    sha256 "a3b8bedb412081b030184b8e4e78edd22b3ab6ab56758dde50b8b5aa4ea8e686"
+    url "https://github.com/abrignoni/RLEAPP/releases/download/v2026.5.2/RLEAPP-2026.5.2-macos-arm64.dmg"
+    sha256 "e0fba1ec05ec4fb906e364053e58ca3f077d7f1e7f012a887df9cf5484efe3b9"
   end
 
   name "RLEAPP"

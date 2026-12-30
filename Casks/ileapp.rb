@@ -1,12 +1,12 @@
 cask "ileapp" do
-  version "v2026.5.1"
+  version "v2026.5.2"
 
   if Hardware::CPU.intel?
-    url "https://github.com/abrignoni/iLEAPP/releases/download/v2026.5.1/iLEAPP-2026.5.1-macos-x64.dmg"
-    sha256 "23eb4ac78a4efcdef709692932b4b6fd83ce50175181b18c91fd42ec32e33f17"
+    url "https://github.com/abrignoni/iLEAPP/releases/download/v2026.5.2/iLEAPP-2026.5.2-macos-x64.dmg"
+    sha256 "86641e31efd9fe4a256c5e66ba332d54419283fbe600f0c9d16ec3a1df4ab174"
   else
-    url "https://github.com/abrignoni/iLEAPP/releases/download/v2026.5.1/iLEAPP-2026.5.1-macos-arm64.dmg"
-    sha256 "6308ab2e10335240a03f3a7d3a92f7d75c8e324dfee4e7ed18ee8e6ce1380cf8"
+    url "https://github.com/abrignoni/iLEAPP/releases/download/v2026.5.2/iLEAPP-2026.5.2-macos-arm64.dmg"
+    sha256 "d312ff79dd1fb4d9271e4785705db254a1d80ceaae6b8cdd90e4f53dd54f8752"
   end
 
   name "iLEAPP"
