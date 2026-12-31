@@ -1,12 +1,12 @@
 cask "aleapp" do
-  version "v2026.5.2"
+  version "v2026.5.3"
 
   if Hardware::CPU.intel?
-    url "https://github.com/abrignoni/ALEAPP/releases/download/v2026.5.2/ALEAPP-2026.5.2-macos-x64.dmg"
-    sha256 "efcb8b8aa043b7ba50e24d0f26c804141feac1fdb7d089aad9ef3a3f5eb1daa6"
+    url "https://github.com/abrignoni/ALEAPP/releases/download/v2026.5.3/ALEAPP-2026.5.3-macos-x64.dmg"
+    sha256 "b072d3f5162f4e40f9d96ab02951217e350f5ef929d30183b7d7e79c272c8a14"
   else
-    url "https://github.com/abrignoni/ALEAPP/releases/download/v2026.5.2/ALEAPP-2026.5.2-macos-arm64.dmg"
-    sha256 "0a385023db10ce90d90c78507c6bcb541e469d528571c4745dbee728dfb9fc76"
+    url "https://github.com/abrignoni/ALEAPP/releases/download/v2026.5.3/ALEAPP-2026.5.3-macos-arm64.dmg"
+    sha256 "fecf01aa16f4ca1c4c866e2f3507e8878ec55143c2de7036a9b9921873a4a96a"
   end
 
   name "ALEAPP"
